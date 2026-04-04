@@ -10,7 +10,7 @@ export const personalDetails = {
   tagline: "Architecting robust solutions with a creative touch.",
   email: "pranavgoel2022@gmail.com",
   phone: "+91 9873563624",
-  resume: "../images-pdf/Pranav-Resume (6).pdf", 
+  resume: "../images-pdf/Pranav_Resume_Ag2.pdf", 
   socials: {
     github: "https://github.com/PranavGoel26",
     linkedin: "https://linkedin.com/in/pranav-goel22",
